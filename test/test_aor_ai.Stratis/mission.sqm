@@ -8,7 +8,7 @@ class EditorData
 	toggles=1;
 	class ItemIDProvider
 	{
-		nextID=1607;
+		nextID=1611;
 	};
 	class MarkerIDProvider
 	{
@@ -16,79 +16,19 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=282;
+		nextID=288;
 	};
 	class Camera
 	{
-		pos[]={2752.8716,197.24422,5553.1108};
-		dir[]={-0.045144588,-0.77968454,0.62456286};
-		up[]={-0.05621095,0.6261673,0.77765733};
-		aside[]={0.99740911,-4.8242509e-07,0.072095767};
+		pos[]={2804.7219,23.110519,5674.9229};
+		dir[]={-0.73895842,-0.62561136,0.25014797};
+		up[]={-0.5925827,0.78013122,0.2005973};
+		aside[]={0.32064667,5.0340896e-07,0.94721258};
 	};
 };
 binarizationWanted=0;
 sourceName="test_aor_ai";
-addons[]=
-{
-	"A3_Misc_F_Helpers",
-	"A3_Modules_F_Curator_Curator",
-	"A3_Characters_F",
-	"A3_Weapons_F_Rifles_Khaybar",
-	"A3_Weapons_F_Acc",
-	"ace_realisticnames",
-	"ace_scopes",
-	"ace_laserpointer",
-	"A3_Weapons_F",
-	"ace_smallarms",
-	"ace_ballistics",
-	"A3_Weapons_F_Pistols_Rook40",
-	"ace_nightvision",
-	"ace_hearing",
-	"A3_Weapons_F_Items",
-	"ace_medical_treatment",
-	"ace_attach",
-	"ace_chemlights",
-	"cba_jam",
-	"A3_Weapons_F_Mark",
-	"ace_reload",
-	"A3_Props_F_Orange_Humanitarian_Garbage",
-	"A3_Structures_F_Kart_Mil_Flags",
-	"A3_Soft_F_Gamma_Truck_01",
-	"ace_cargo",
-	"OPTRE_UNSC_Units_Army",
-	"A3_Structures_F_Civ_Statues",
-	"comp21_grunt_units",
-	"OPTRE_FC_Weapons_PlasmaRifle",
-	"OPTRE_FC_ACE_Compat",
-	"OPTRE_FC_Weapons_Ammo",
-	"comp21_grunt_gear",
-	"comp21_grunt",
-	"comp21_grenade",
-	"OPTRE_FC_Weapons_PlasmaGrenade",
-	"comp21_optre",
-	"A3_Structures_F_Civ_Camping",
-	"cba_xeh",
-	"OPTRE_Weapons_AR",
-	"OPTRE_Weapons_MA37K",
-	"OPTRE_Weapons_Ammo",
-	"OPTRE_ACE_Compat",
-	"OPTRE_Weapons_Items",
-	"OPTRE_ACE_Compat_Medical",
-	"comp21_brute_units",
-	"A3_Weapons_F_Exp_Launchers_RPG7",
-	"ace_overpressure",
-	"ace_reloadlaunchers",
-	"A3_Weapons_F_Exp",
-	"comp21_brute_units_optre",
-	"OPTRE_FC_Weapons_Shade",
-	"OPTRE_FC_Vehicles_T32_Ghost",
-	"OPTRE_FC_Vehicles_T26",
-	"OPTRE_FC_Vehicles_Spectre",
-	"OPTRE_FC_Vehicles_Spirit",
-	"OPTRE_FC_Weapons_Pek_Pattern_Plasma_Cannon",
-	"comp21_brute_gear",
-	"comp21_brute"
-};
+addons[] = {};
 class AddonsMetaData
 {
 	class List
@@ -415,7 +355,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=50;
+		items=51;
 		class Item0
 		{
 			dataType="Object";
@@ -535,7 +475,6 @@ class Mission
 					flags=7;
 					class Attributes
 					{
-						isPlayer=1;
 						class Inventory
 						{
 							class primaryWeapon
@@ -3755,7 +3694,7 @@ class Mission
 			side="East";
 			class Entities
 			{
-				items=3;
+				items=4;
 				class Item0
 				{
 					dataType="Object";
@@ -3789,6 +3728,22 @@ class Mission
 					atlOffset=4.863739e-05;
 				};
 				class Item2
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={2787.1948,6.481626,5680.5757};
+					};
+					side="East";
+					flags=5;
+					class Attributes
+					{
+					};
+					id=1610;
+					type="comp21_brute_h2_tartarus";
+					atlOffset=2.8610229e-06;
+				};
+				class Item3
 				{
 					dataType="Waypoint";
 					loiterAltitude=-3.4028235e+38;
@@ -6455,6 +6410,78 @@ class Mission
 			};
 			id=1605;
 			atlOffset=-0.0036067963;
+		};
+		class Item50
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={2896.426,9.0943718,6117.4326};
+					};
+					side="West";
+					flags=7;
+					class Attributes
+					{
+						isPlayer=1;
+					};
+					id=1608;
+					type="B_Soldier_A_F";
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="allowDamage";
+							expression="_this allowdamage _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="BOOL";
+									value=0;
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="speaker";
+							expression="_this setspeaker _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="Male03ENG";
+								};
+							};
+						};
+						class Attribute2
+						{
+							property="pitch";
+							expression="_this setpitch _value;";
+							class Value
+							{
+								class data
+								{
+									singleType="SCALAR";
+									value=1.02;
+								};
+							};
+						};
+						nAttributes=3;
+					};
+				};
+			};
+			class Attributes
+			{
+			};
+			id=1607;
 		};
 	};
 };
