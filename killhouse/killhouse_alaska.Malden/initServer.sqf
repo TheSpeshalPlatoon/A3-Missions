@@ -14,4 +14,4 @@ _cellsize = getterraininfo#2;
 		} foreach (_x select [1,count _x-1]);
 	} foreach _ySegments;
 } foreach _heightMap;
-setterrainheight [_deformations,true];
+setterrainheight [_deformations,false];
