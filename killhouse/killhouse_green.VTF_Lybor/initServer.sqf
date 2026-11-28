@@ -1,3 +1,5 @@
+if (isClass (configFile >> "CfgPatches" >> "GF_Deformer")) exitwith {};
+
 //["exportSQF"] call GF_fnc_deformFunc;  //-- Export Deformer data
 
 if (!isserver) exitwith {};
@@ -14,4 +16,4 @@ _cellsize = getterraininfo#2;
 		} foreach (_x select [1,count _x-1]);
 	} foreach _ySegments;
 } foreach _heightMap;
-setterrainheight [_deformations,true];
+setterrainheight [_deformations,false];
