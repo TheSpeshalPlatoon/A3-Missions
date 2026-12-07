@@ -6,30 +6,57 @@ class EditorData
 	scaleGridStep=1;
 	autoGroupingDist=10;
 	toggles=513;
+	mods[]=
+	{
+		"WBK_Zombies_AdvancedEditorSettings"
+	};
 	class ItemIDProvider
 	{
 		nextID=145;
 	};
 	class LayerIndexProvider
 	{
-		nextID=16;
+		nextID=18;
 	};
 	class Camera
 	{
 		pos[]={4428.3511,199.56789,5807.7178};
-		dir[]={0.87129128,-0.46096739,0.16903204};
-		up[]={0.45261607,0.88736415,0.08780928};
-		aside[]={0.19047208,1.336366e-06,-0.98178935};
+		dir[]={0.82628244,-0.55701721,0.083602399};
+		up[]={0.55418777,0.83050084,0.056072142};
+		aside[]={0.10066501,0,-0.99492037};
 	};
 };
 binarizationWanted=0;
 sourceName="zeus_sof";
-addons[] = {};
+addons[]=
+{
+	"A3_Structures_F_Mil_Helipads",
+	"A3_Modules_F_Multiplayer",
+	"CUP_Editor_Structures_Config",
+	"A3_Supplies_F_Orange_Ammoboxes",
+	"A3_Props_F_Orange_Civilian_InfoBoards",
+	"A3_Structures_F_Mil_Fortification",
+	"CUP_Misc3_Config",
+	"CUP_Buildings_Config",
+	"A3_Modules_F",
+	"A3_Props_F_Decade_Objectives",
+	"rhsusf_c_troops",
+	"A3_Weapons_F",
+	"acre_main",
+	"hide_rhs",
+	"rhsusf_c_fmtv",
+	"ace_compat_rhs_usf3",
+	"ace_compat_rhs_usf3_repair",
+	"rhsusf_vehicles",
+	"rhsusf_c_m11xx",
+	"rhsusf_c_Caiman",
+	"rhsusf_c_M1239"
+};
 class AddonsMetaData
 {
 	class List
 	{
-		items=17;
+		items=18;
 		class Item0
 		{
 			className="A3_Structures_F_Mil";
@@ -101,38 +128,43 @@ class AddonsMetaData
 		};
 		class Item11
 		{
+			className="hide_rhs";
+			name="hide_rhs";
+		};
+		class Item12
+		{
 			className="rhsusf_c_fmtv";
 			name="FMTV Trucks";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item12
+		class Item13
 		{
 			className="ace_compat_rhs_usf3";
 			name="ACE3 - RHS USAF Compatibility";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item13
+		class Item14
 		{
 			className="rhsusf_vehicles";
 			name="rhsusf_vehicles";
 		};
-		class Item14
+		class Item15
 		{
 			className="rhsusf_c_m11xx";
 			name="M1151/M1152/M1165";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item15
+		class Item16
 		{
 			className="rhsusf_c_Caiman";
 			name="Caiman MRAP";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item16
+		class Item17
 		{
 			className="rhsusf_c_M1239";
 			name="SOCOM AUV MRAP";
@@ -3938,7 +3970,7 @@ class Mission
 						class Attribute0
 						{
 							property="groupID";
-							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 							class Value
 							{
 								class data
@@ -4193,7 +4225,7 @@ class Mission
 						class Attribute0
 						{
 							property="groupID";
-							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 							class Value
 							{
 								class data
@@ -4325,7 +4357,7 @@ class Mission
 						class Attribute0
 						{
 							property="groupID";
-							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 							class Value
 							{
 								class data
@@ -4554,7 +4586,7 @@ class Mission
 				};
 			};
 			id=65;
-			atlOffset=0.010421753;
+			atlOffset=-0.017868042;
 		};
 	};
 };
