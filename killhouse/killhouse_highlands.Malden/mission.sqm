@@ -20,11 +20,11 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=8747;
+		nextID=8700;
 	};
 	class Camera
 	{
-		pos[]={7998.3584,141.29953,10231.687};
+		pos[]={7998.3584,140.64549,10231.687};
 		dir[]={-0.095396779,-0.64081562,0.76190192};
 		up[]={-0.079623602,0.76761597,0.63591516};
 		aside[]={0.99236554,-2.0057923e-06,0.12425697};
@@ -135,12 +135,15 @@ addons[]=
 	"A3_Structures_F_Orange_Signs_Special",
 	"A3_Supplies_F_Orange_Ammoboxes",
 	"tsp_music_radio",
+	"luds_muzshmoke",
 	"A3_Weapons_F_Exp_Rifles_SPAR_01",
 	"cba_jr",
 	"ace_scopes",
 	"A3_Weapons_F_Acc",
 	"A3_Weapons_F_Pistols_P07",
 	"DSA_Spooks",
+	"jsrs_soundmod_complete_edition",
+	"jsrs_soundmod_ce_reloadingsounds",
 	"acre_main",
 	"A3_Weapons_F_Items",
 	"ace_medical_treatment",
@@ -158,7 +161,7 @@ class AddonsMetaData
 {
 	class List
 	{
-		items=59;
+		items=62;
 		class Item0
 		{
 			className="Bro_MSW_Base";
@@ -489,70 +492,88 @@ class AddonsMetaData
 		};
 		class Item48
 		{
+			className="luds_muzshmoke";
+			name="luds_muzshmoke";
+		};
+		class Item49
+		{
 			className="cba_jr";
 			name="Community Base Addons - Joint Rails";
 			author="CBA Team";
 			url="https://www.github.com/CBATeam/CBA_A3";
 		};
-		class Item49
+		class Item50
 		{
 			className="ace_scopes";
 			name="ACE3 - Scopes";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item50
+		class Item51
 		{
 			className="DSA_Spooks";
 			name="Drongos Spooks and Anomalies";
 			author="Drongo";
 		};
-		class Item51
+		class Item52
+		{
+			className="A3_Sounds_F";
+			name="Arma 3 - Sound Effects";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item53
+		{
+			className="jsrs_soundmod_ce_reloadingsounds";
+			name="jsrs_soundmod_ce_reloadingsounds";
+			author="LordJarhead";
+		};
+		class Item54
 		{
 			className="acre_main";
 			name="ACRE2 - Main";
 			author="ACRE2Team";
 			url="https://github.com/IDI-Systems/acre2";
 		};
-		class Item52
+		class Item55
 		{
 			className="ace_medical_treatment";
 			name="ACE3 - Medical Treatment";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item53
+		class Item56
 		{
 			className="tsp_medical";
 			name="tsp_medical";
 		};
-		class Item54
+		class Item57
 		{
 			className="ace_attach";
 			name="ACE3 - Attach";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item55
+		class Item58
 		{
 			className="ace_hearing";
 			name="ACE3 - Hearing";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item56
+		class Item59
 		{
 			className="ace_nightvision";
 			name="ACE3 - Night Vision";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item57
+		class Item60
 		{
 			className="hide_ace";
 			name="hide_ace";
 		};
-		class Item58
+		class Item61
 		{
 			className="Desert";
 			name="Desert";
@@ -110886,7 +110907,7 @@ class Mission
 						class Attribute0
 						{
 							property="groupID";
-							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 							class Value
 							{
 								class data
@@ -128230,7 +128251,7 @@ class Mission
 						class Attribute0
 						{
 							property="groupID";
-							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 							class Value
 							{
 								class data
