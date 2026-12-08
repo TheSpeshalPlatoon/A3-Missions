@@ -1,4 +1,4 @@
-author = "N1C0"; onLoadName = "Fallen Angel"; class Header {gameType = COOP}; loadScreen = __EVAL(selectRandom["overview.jpg"]); 
+author = "N1C0"; onLoadName = "Fallen Angel"; onLoadMission = "Bad Exfil left 2nd Infantry Combat Brigade stranded behind enemy lines."; class Header {gameType = COOP}; loadScreen = __EVAL(selectRandom["overview.jpg"]); 
 
 class CfgFunctions {class tsp_core {class functions {class init {file = "\tsp_core\initFramework.sqf"; preInit = true};};};};  //-- Addon mode needs full path (\tsp_core\)
 #include "\a3\ui_f\hpp\definecommongrids.inc"
@@ -60,8 +60,13 @@ tsp_roles[] = {
 			{"Missile Specialist", "rhsusf_army_ocp_arb_maaws", {"usa_para","usa_missile"}, "iconManAT_ca.paa"}
 		}}
 	}},
-	{"USAF - Air Force Special Operations ", "\tsp_core\data\insignia\usa_160soar.paa", "playerSide == west", {
-		{"Spectre 1", "markers\nato\b_plane.paa", {{"Jet Pilot", "rhsusf_airforce_pilot", {"usa_soar"}, "iconManOfficer_ca.paa"}}}
+	{"USAF - Air Force Special Operations", "\tsp_core\data\insignia\usa_160soar.paa", "playerSide == west", {
+		{"Spectre 1", "markers\nato\b_plane.paa", {
+			{"Jet Pilot", "rhsusf_airforce_pilot", {"usa_soar"}, "iconManOfficer_ca.paa"}
+		}},
+				{"Anvil 1", "markers\nato\b_plane.paa", {
+			{"Jet Pilot", "rhsusf_airforce_pilot", {"usa_soar"}, "iconManOfficer_ca.paa"}
+		}}
 	}}
 };
 
