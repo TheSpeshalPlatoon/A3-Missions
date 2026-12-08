@@ -217,7 +217,7 @@ class CfgLoadouts {  //-- QT allows for using #definitions within a string
     tsp_civilian_mechanic = QT _n=((round random 4)+1);[[],[],[],['UK3CB_CHC_C_U_Overall_0'+(str _n),[]],[],[],'','',[],['','','','','','']]QT;
     tsp_civilian_firefighter = QT QT;
     tsp_civilian_paramedic = QT QT;    
-    tsp_civilian_policeman = QT[[],[],['rhs_weap_makarov_pm','','','',['rhs_mag_9x18_8_57N181S',8],[],''],['a2_policeman',[['ACRE_BF888S',1],['FirstAidKit',1]]],['rhs_vest_pistol_holster',[['rhs_mag_9x18_8_57N181S',2,8]]],[],'UK3CB_H_Police_Cap','',[],['ItemMap','','','ItemCompass','ItemWatch','']]QT;
+    tsp_civilian_policeman = QT[[],[],['rhs_weap_makarov_pm','','','',['rhs_mag_9x18_8_57N181S',8],[],''],['a2_policeman',[['ACRE_BF888S',1],['FirstAidKit',1],['ACE_HandCuffs',2]]],['rhs_vest_pistol_holster',[['rhs_mag_9x18_8_57N181S',2,8]]],[],'UK3CB_H_Police_Cap','',[],['ItemMap','','','ItemCompass','ItemWatch','']]QT;
     
     tsp_civilian_doctor = QT[[],[],[],['UK3CB_CHC_C_U_DOC_01',[]],[],[],'','',[],['','','','','','']]QT;
     tsp_civilian_teacher = QT[[],[],[],['UK3CB_CHC_C_U_DOC_02',[]],[],[],'','',[],['','','','','','']]QT;

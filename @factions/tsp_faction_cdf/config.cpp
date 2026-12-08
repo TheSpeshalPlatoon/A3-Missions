@@ -91,7 +91,7 @@ class CfgLoadouts {  //-- QT allows for using #definitions within a string
 
 
 
-    #define PARA_ITEMS ITEMS_SL,['ACE_EarPlugs',1],['ACE_Flashlight_XL50',1],['ACE_CableTie',2],['ACRE_BF888S',1],['tsp_ifak',1],['tsp_gear_manta',1]
+    #define PARA_ITEMS ITEMS_SL,['ACE_EarPlugs',1],['ACE_Flashlight_XL50',1],['ACE_CableTie',2],['acre_crs_uv5r',1],['tsp_ifak',1],['tsp_gear_manta',1]
     #define PARA_HEAD selectRandom['tsp_gear_fast_mt_green_manta','tsp_gear_fast_mt_greenCover_manta']
     #define PARA_HATS selectRandom[selectRandom['H_Booniehat_oli','rhs_headband'],selectRandom['H_Cap_blk','H_Cap_oli'],NGD_HATS]
 
@@ -115,7 +115,7 @@ class CfgLoadouts {  //-- QT allows for using #definitions within a string
 
 
 
-    #define OMON_ITEMS ['ACE_EarPlugs',1],['ACE_Flashlight_KSF1',1],['ACE_CableTie',2],['ACRE_BF888S',1],['tsp_ifak',1],['tsp_sling_1point',1],[KNIFE,1]
+    #define OMON_ITEMS ['ACE_EarPlugs',1],['ACE_Flashlight_KSF1',1],['ACE_HandCuffs',2],['ACRE_BF888S',1],['tsp_ifak',1],['tsp_sling_1point',1],[KNIFE,1]
     #define OMON_HEAD selectRandom['rhs_zsh','rhs_zsh_blk','rhs_zsh_blk']
     #define OMON_HATS selectRandom['rhs_omon_cap','rhs_beanie_black']
     #define OMON_EYE selectRandom['','G_Balaclava_blk','G_Balaclava_blk','G_Balaclava_blk','G_Balaclava_oli']

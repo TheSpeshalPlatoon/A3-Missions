@@ -161,7 +161,7 @@ class CfgVehicles {
 class CfgLoadouts {  //-- QT allows for using #definitions within a string
     #define QT "
 
-    #define ITEMS ['ACE_EarPlugs',1],['ACE_CableTie',1],['ACRE_BF888S',1],['tsp_ifak',1],['tsp_gear_manta',1],['tsp_gear_tec',1]
+    #define ITEMS ['ACE_EarPlugs',1],['ACE_CableTie',1],['acre_crs_uv5r',1],['tsp_ifak',1],['tsp_gear_manta',1],['tsp_gear_tec',1]
 
     #define AKM selectRandom['rhs_weap_akm_zenitco01_b33_grip1','rhs_weap_akms','rhs_weap_ak104_npz'] 
     #define AK74 selectRandom['rhs_weap_aks74n_2_npz'] 
@@ -200,14 +200,14 @@ class CfgLoadouts {  //-- QT allows for using #definitions within a string
     tsp_ion_pilot = QT[[],[],['rhsusf_weap_m9','','','',['rhsusf_mag_15Rnd_9x19_JHP',15],[],''],['a2_pilot',[ITEMS,[KNIFE,1],['ACRE_PRC152',1],['ACE_HandFlare_Red',1,1],['ACE_HandFlare_Green',1,1],['Chemlight_green',2,1],['rhs_mag_m18_purple',1,1]]],['rhs_belt_holster',[['rhsusf_mag_15Rnd_9x19_FMJ',1,15]]],[],'tsp_gear_amp_black','',[],['ItemMap','tsp_trijatta','','ItemCompass','ItemWatch','']]QT;
     tsp_ion_helipilot = QT[['a2_mp5','','','',['30Rnd_9x21_Mag_SMG_02',30],[],''],[],['rhsusf_weap_m9','','','',['rhsusf_mag_15Rnd_9x19_JHP',15],[],''],['a2_pilot',[ITEMS,[KNIFE,1],['tsp_sling_1point',1]]],['UK3CB_V_Pilot_Vest_Black',[['ACRE_PRC152',1],['rhs_mag_30Rnd_556x45_M855A1_Stanag',2,30],['rhsusf_mag_15Rnd_9x19_FMJ',2,15],    [['hgun_Pistol_Signal_F','','','',['6Rnd_GreenSignal_F',6],[],''],1],['6Rnd_GreenSignal_F',2,6],['rhs_mag_an_m8hc',1,1],['rhs_mag_m18_green',1,1],['rhs_mag_m18_purple',1,1],['rhs_mag_m18_red',1,1],['Chemlight_green',2,1],['ACE_HandFlare_Green',1,1],['ACE_HandFlare_Red',1,1]]],[],'rhsusf_hgu56p_white','',[],['ItemMap','tsp_trijatta','','ItemCompass','ItemWatch','rhsusf_ANVIS']]QT;
 
-    #define GUARD_ITEMS ['ACE_EarPlugs',1],['ACE_CableTie',1],['ACRE_BF888S',1],['tsp_ifak',1],['tsp_sling_1point',1]
+    #define GUARD_ITEMS ['ACE_EarPlugs',1],['ACE_CableTie',1],['acre_crs_uv5r',1],['tsp_ifak',1],['tsp_sling_1point',1]
     #define GUARD_UNIFORMS selectRandom['U_Marshal','a2_hladik2','U_C_HunterBody_grn'] 
 
     tsp_ion_guard = QT[[],[],['rhsusf_weap_m9','','','',['rhsusf_mag_15Rnd_9x19_JHP',15],[],''],[GUARD_UNIFORMS,[GUARD_ITEMS,['rhsusf_mag_15Rnd_9x19_JHP',1,15]]],['rhs_belt_holster',[['rhsusf_mag_15Rnd_9x19_JHP',3,15]]],[],CAPS,'',[],['ItemMap','','','ItemCompass','ItemWatch','']]QT;
     tsp_ion_guard_akm = QT[['rhs_weap_akms','rhs_acc_dtkakm','','',['rhs_30Rnd_762x39mm_bakelite',30],[],''],[],KNIFE,[GUARD_UNIFORMS,[GUARD_ITEMS]],['rhs_belt_holster',[['rhs_30Rnd_762x39mm_bakelite',1,30]]],[],CAPS,'',[],['ItemMap','','','ItemCompass','ItemWatch','']]QT;
     tsp_ion_guard_m4 = QT[['rhs_weap_m4_handguard','','','',['rhs_mag_30Rnd_556x45_M855A1_Stanag',30],[],'rhs_acc_m4_handguard'],[],KNIFE,[GUARD_UNIFORMS,[GUARD_ITEMS]],['rhs_belt_holster',[['rhs_mag_30Rnd_556x45_M855A1_Stanag',2,30]]],[],CAPS,'',[],['ItemMap','','','ItemCompass','ItemWatch','']]QT;
 
-    #define FORMAL_ITEMS ['ACE_EarPlugs',1],['ACE_CableTie',1],['ACRE_BF888S',1],['tsp_ifak',1]
+    #define FORMAL_ITEMS ['ACE_EarPlugs',1],['ACE_CableTie',1],['acre_crs_uv5r',1],['tsp_ifak',1]
 
     tsp_ion_formal_moe = QT[['rhs_weap_m4_moe','','','tsp_acc_xps3_black',['Tier1_30Rnd_556x45_M855_EMag',30],[],'rhs_acc_m4_moe'],[],['rhsusf_weap_glock17g4','','Tier1_X300U','',['rhsusf_mag_17Rnd_9x19_JHP',17],[],''],['U_Marshal',[FORMAL_ITEMS,[KNIFE,1]]],['mbavr_r',[['rhsusf_mag_17Rnd_9x19_FMJ',2,17],['Tier1_30Rnd_556x45_M855_EMag',4,30],['Tier1_30Rnd_556x45_M856_EMag',4,30],['rhs_mag_an_m8hc',1,1],['rhs_mag_m67',1,1],['tsp_flashbang_m84',1,1]]],[],selectRandom[CAPS,HEADSETS],EYE,[],['ItemMap','','','ItemCompass','ItemWatch','']]QT;
     tsp_ion_formal_m4 = QT[['rhs_weap_m4_handguard','','','',['rhs_mag_30Rnd_556x45_M855A1_Stanag',30],[],'rhs_acc_m4_handguard'],[],['rhsusf_weap_glock17g4','','','',['rhsusf_mag_17Rnd_9x19_JHP',17],[],''],['U_Marshal',[FORMAL_ITEMS,[KNIFE,1]]],['mbavr_l',[['rhsusf_mag_17Rnd_9x19_FMJ',2,17],['rhs_mag_30Rnd_556x45_M855_Stanag_Pull',3,30],['rhs_mag_30Rnd_556x45_M855_Stanag_Pull_Tracer_Red',3,30],['rhs_mag_an_m8hc',1,1],['rhs_mag_m67',1,1],['tsp_flashbang_m84',1,1]]],[],selectRandom[CAPS,HEADSETS],'G_Bandanna_oli',[],['ItemMap','','','ItemCompass','ItemWatch','']]QT;
