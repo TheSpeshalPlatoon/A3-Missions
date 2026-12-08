@@ -12,18 +12,18 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=747;
+		nextID=748;
 	};
 	class LayerIndexProvider
 	{
-		nextID=1013;
+		nextID=1053;
 	};
 	class Camera
 	{
-		pos[]={4367.7568,6.9329019,3861.4941};
-		dir[]={-0.07257805,-0.29628751,-0.95239633};
-		up[]={-0.022520965,0.9550674,-0.29550546};
-		aside[]={-0.99716341,-2.1834858e-06,0.07599467};
+		pos[]={4352.2236,10.635704,3864.6187};
+		dir[]={0.11520483,-0.36086938,-0.92547882};
+		up[]={0.044578839,0.93261498,-0.358109};
+		aside[]={-0.9923467,-1.3675344e-07,-0.12352958};
 	};
 };
 binarizationWanted=0;
@@ -52,7 +52,7 @@ addons[]=
 	"tsp_animate",
 	"acre_sys_R168",
 	"tsp_melee_ak",
-	"acre_sys_r187",
+	"rusr_r187p1",
 	"rhssaf_c_weapons",
 	"ace_captives",
 	"tsp_rhs_tweak",
@@ -286,10 +286,10 @@ class AddonsMetaData
 		};
 		class Item22
 		{
-			className="acre_sys_r187";
-			name="ACRE2 - R-187-P1 Azart";
-			author="ACRE2Team";
-			url="https://github.com/IDI-Systems/acre2";
+			className="rusr_r187p1";
+			name="Russian Radio Suite - R-187P1";
+			author="Andx";
+			url="https://github.com/Andx667/russian-radio-suite";
 		};
 		class Item23
 		{
@@ -1375,7 +1375,7 @@ class Mission
 																class data
 																{
 																	singleType="STRING";
-																	value="ACRE_R187";
+																	value="ACRE_RUSR_R187P1";
 																};
 															};
 															class Item9
@@ -2566,7 +2566,7 @@ class Mission
 														singleType="ARRAY";
 														class value
 														{
-															items=4;
+															items=5;
 															class Item0
 															{
 																class data
@@ -2597,6 +2597,14 @@ class Mission
 																{
 																	singleType="STRING";
 																	value="rhs_acc_1p78";
+																};
+															};
+															class Item4
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="ACRE_R169";
 																};
 															};
 														};
@@ -3810,7 +3818,7 @@ class Mission
 														singleType="ARRAY";
 														class value
 														{
-															items=168;
+															items=173;
 															class Item0
 															{
 																class data
@@ -5155,6 +5163,46 @@ class Mission
 																	value="rhs_balaclava1_olive";
 																};
 															};
+															class Item168
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_acc_perst3";
+																};
+															};
+															class Item169
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_acc_perst3_top";
+																};
+															};
+															class Item170
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_acc_perst3_2dp_h";
+																};
+															};
+															class Item171
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_acc_tgpv";
+																};
+															};
+															class Item172
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_acc_tgpv2";
+																};
+															};
 														};
 													};
 												};
@@ -5263,7 +5311,7 @@ class Mission
 														singleType="ARRAY";
 														class value
 														{
-															items=341;
+															items=351;
 															class Item0
 															{
 																class data
@@ -7990,6 +8038,86 @@ class Mission
 																{
 																	singleType="STRING";
 																	value="UK3CB_H_Ushanka_Cap_01";
+																};
+															};
+															class Item341
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_6b47";
+																};
+															};
+															class Item342
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_6b47_bare";
+																};
+															};
+															class Item343
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_6b47_6m2";
+																};
+															};
+															class Item344
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_6b47_6m2_1";
+																};
+															};
+															class Item345
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_6b47_bare_d";
+																};
+															};
+															class Item346
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_6b47_emr_2";
+																};
+															};
+															class Item347
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_6b47_emr_1";
+																};
+															};
+															class Item348
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_6b47_emr";
+																};
+															};
+															class Item349
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_6b47_6B50";
+																};
+															};
+															class Item350
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="rhs_6b47_ess";
 																};
 															};
 														};
@@ -11736,7 +11864,7 @@ class Mission
 														singleType="ARRAY";
 														class value
 														{
-															items=48;
+															items=50;
 															class Item0
 															{
 																class data
@@ -12119,6 +12247,22 @@ class Mission
 																{
 																	singleType="STRING";
 																	value="rhs_acc_pgs64_74un";
+																};
+															};
+															class Item48
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="ACRE_RUSR_R107";
+																};
+															};
+															class Item49
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="ACRE_RUSR_R105D";
 																};
 															};
 														};
@@ -13085,7 +13229,7 @@ class Mission
 													items=1;
 													class Item0
 													{
-														name="ACRE_R187";
+														name="ACRE_RUSR_R187P1";
 														count=1;
 													};
 												};
@@ -13297,7 +13441,7 @@ class Mission
 													items=1;
 													class Item0
 													{
-														name="ACRE_R187";
+														name="ACRE_RUSR_R187P1";
 														count=1;
 													};
 												};
@@ -13503,7 +13647,7 @@ class Mission
 													items=2;
 													class Item0
 													{
-														name="ACRE_R187";
+														name="ACRE_RUSR_R187P1";
 														count=1;
 													};
 													class Item1
@@ -13714,7 +13858,7 @@ class Mission
 													items=2;
 													class Item0
 													{
-														name="ACRE_R187";
+														name="ACRE_RUSR_R187P1";
 														count=1;
 													};
 													class Item1
@@ -13958,7 +14102,7 @@ class Mission
 													};
 													class Item1
 													{
-														name="ACRE_R187";
+														name="ACRE_RUSR_R187P1";
 														count=1;
 													};
 													class Item2
@@ -14215,7 +14359,7 @@ class Mission
 													items=2;
 													class Item0
 													{
-														name="ACRE_R187";
+														name="ACRE_RUSR_R187P1";
 														count=1;
 													};
 													class Item1
@@ -14441,7 +14585,7 @@ class Mission
 													items=1;
 													class Item0
 													{
-														name="ACRE_R187";
+														name="ACRE_RUSR_R187P1";
 														count=1;
 													};
 												};
@@ -14528,7 +14672,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -18983,7 +19127,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -27421,7 +27565,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -35113,7 +35257,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -43447,7 +43591,7 @@ class Mission
 														singleType="ARRAY";
 														class value
 														{
-															items=19;
+															items=23;
 															class Item0
 															{
 																class data
@@ -43598,6 +43742,38 @@ class Mission
 																{
 																	singleType="STRING";
 																	value="rhsusf_ANPVS_14_stow";
+																};
+															};
+															class Item19
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="ACRE_CRS_VX8";
+																};
+															};
+															class Item20
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="ACRE_CRS_UV5R";
+																};
+															};
+															class Item21
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="crs_uv5r_battery";
+																};
+															};
+															class Item22
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="crs_vx8_battery";
 																};
 															};
 														};
@@ -46264,7 +46440,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -46915,7 +47091,7 @@ class Mission
 						class Attribute0
 						{
 							property="groupID";
-							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 							class Value
 							{
 								class data
@@ -47159,7 +47335,7 @@ class Mission
 						class Attribute0
 						{
 							property="groupID";
-							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 							class Value
 							{
 								class data
@@ -51847,7 +52023,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -56843,7 +57019,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -61187,7 +61363,7 @@ class Mission
 											items=2;
 											class Item0
 											{
-												name="ACRE_R187";
+												name="ACRE_RUSR_R187P1";
 												count=1;
 											};
 											class Item1
@@ -61272,7 +61448,7 @@ class Mission
 						class Attribute0
 						{
 							property="groupID";
-							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+							expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 							class Value
 							{
 								class data
@@ -78213,7 +78389,7 @@ class Mission
 														singleType="ARRAY";
 														class value
 														{
-															items=60;
+															items=64;
 															class Item0
 															{
 																class data
@@ -78692,6 +78868,38 @@ class Mission
 																{
 																	singleType="STRING";
 																	value="ACRE_BF888S";
+																};
+															};
+															class Item60
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="ACRE_CRS_UV5R";
+																};
+															};
+															class Item61
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="ACRE_CRS_VX8";
+																};
+															};
+															class Item62
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="crs_uv5r_battery";
+																};
+															};
+															class Item63
+															{
+																class data
+																{
+																	singleType="STRING";
+																	value="crs_vx8_battery";
 																};
 															};
 														};
